@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 300 450" width="300" height="450" role="img" aria-label="Visible Learning">
+<defs><linearGradient id="g" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#2f7db3"/><stop offset="1" stop-color="#1c4f7a"/></linearGradient>
+<linearGradient id="s" x1="0" x2="1"><stop offset="0" stop-color="#000" stop-opacity=".35"/><stop offset="1" stop-color="#000" stop-opacity="0"/></linearGradient></defs>
+<rect width="300" height="450" fill="url(#g)"/><rect x="28" y="28" width="244" height="394" rx="6" fill="none" stroke="#ffe08a" stroke-opacity=".45"/>
+<g transform="translate(0,10)"><path d="M150 70l95 40-95 40-95-40z" fill="#ffe08a"/><path d="M95 138v32c0 14 110 14 110 0v-32" fill="none" stroke="#ffe08a" stroke-width="5"/><path d="M245 110v52" stroke="#ffe08a" stroke-width="4" stroke-linecap="round"/></g>
+<text x="150" y="262" text-anchor="middle" font-family="Georgia,'Times New Roman',serif" font-weight="700" font-size="27" fill="#FBF8F1"><tspan x="150" dy="0">Visible</tspan><tspan x="150" dy="33">Learning</tspan></text>
+<rect x="125" y="332" width="50" height="2" fill="#ffe08a"/>
+<text x="150" y="418" text-anchor="middle" font-family="Georgia,serif" font-size="12.5" letter-spacing="1.2" fill="#ffe08a">JOHN HATTIE</text>
+<text x="150" y="36" text-anchor="middle" font-family="Arial,sans-serif" font-size="8.5" letter-spacing="3" fill="#fff" opacity=".6">MENEMACA</text>
+<rect width="14" height="450" fill="url(#s)"/><rect x="14" width="1.5" height="450" fill="#fff" opacity=".15"/>
+</svg>

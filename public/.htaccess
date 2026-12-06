@@ -1,0 +1,15 @@
+# MENEMACA - Front controller untuk Apache (Laragon / XAMPP)
+<IfModule mod_rewrite.c>
+    RewriteEngine On
+
+    # Jika file/folder asli ada (css, js, images), tampilkan langsung
+    RewriteCond %{REQUEST_FILENAME} -f [OR]
+    RewriteCond %{REQUEST_FILENAME} -d
+    RewriteRule ^ - [L]
+
+    # Selain itu, semua URL (/katalog, /keranjang, /login, dst.) -> index.php
+    RewriteRule ^ index.php [L,QSA]
+</IfModule>
+
+DirectoryIndex index.php
+Options -Indexes

@@ -1,0 +1,30 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 120 120" role="img" aria-label="Logo MENEMACA">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#2f6350"/>
+      <stop offset="1" stop-color="#16291f"/>
+    </linearGradient>
+    <linearGradient id="gold" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#F6DC92"/>
+      <stop offset="1" stop-color="#C9A24D"/>
+    </linearGradient>
+    <radialGradient id="glow" cx="60" cy="27" r="30" gradientUnits="userSpaceOnUse">
+      <stop offset="0" stop-color="#F6DC92" stop-opacity=".45"/>
+      <stop offset="1" stop-color="#F6DC92" stop-opacity="0"/>
+    </radialGradient>
+  </defs>
+  <rect width="120" height="120" rx="30" fill="url(#bg)"/>
+  <circle cx="60" cy="27" r="30" fill="url(#glow)"/>
+  <!-- bintang makna -->
+  <path d="M60 11 L63.4 22.6 L75 26 L63.4 29.4 L60 41 L56.6 29.4 L45 26 L56.6 22.6 Z" fill="url(#gold)"/>
+  <!-- tunas / daun -->
+  <path d="M60 66 C60 58 60 52 60 46" stroke="#A8B7A0" stroke-width="3" stroke-linecap="round" fill="none"/>
+  <path d="M60 58 C50 59 43 53 42 45 C51 44 59 49 60 58 Z" fill="#A8B7A0"/>
+  <path d="M60 52 C70 53 77 47 78 39 C69 38 61 43 60 52 Z" fill="#C2CEC0"/>
+  <!-- buku terbuka -->
+  <path d="M60 94 C50 85 33 82 18 87 L18 58 C33 53 50 56 60 66 Z" fill="#F8F5EF"/>
+  <path d="M60 94 C70 85 87 82 102 87 L102 58 C87 53 70 56 60 66 Z" fill="#EAE8E2"/>
+  <path d="M60 66 L60 94" stroke="#234638" stroke-width="2" stroke-linecap="round"/>
+  <path d="M25 66 C37 63 49 66 55 71 M25 74 C37 71 49 74 55 79" stroke="#A8B7A0" stroke-width="2" stroke-linecap="round" fill="none"/>
+  <path d="M95 66 C83 63 71 66 65 71 M95 74 C83 71 71 74 65 79" stroke="#C2CEC0" stroke-width="2" stroke-linecap="round" fill="none"/>
+</svg>

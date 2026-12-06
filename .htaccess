@@ -1,0 +1,11 @@
+# MENEMACA - dipakai jika Apache mengarah ke folder root proyek (bukan /public)
+<IfModule mod_rewrite.c>
+    RewriteEngine On
+
+    # Blokir akses langsung ke folder & file sensitif
+    RewriteRule ^(app|database|storage)(/|$) - [F,L]
+    RewriteRule ^(\.env.*|README\.md|test_.*\.php|run\.bat)$ - [F,L]
+
+    # Teruskan semuanya ke folder public (kecuali yang sudah menuju public/)
+    RewriteRule ^(?!public/)(.*)$ public/$1 [L]
+</IfModule>

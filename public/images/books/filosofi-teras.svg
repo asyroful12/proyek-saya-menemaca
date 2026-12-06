@@ -1,0 +1,89 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 300 450" width="300" height="450" role="img" aria-label="Filosofi Teras">
+<defs>
+  <linearGradient id="g" x1="0" y1="0" x2="1" y2="1">
+    <stop offset="0%" stop-color="#1e3f32"/>
+    <stop offset="60%" stop-color="#142c23"/>
+    <stop offset="100%" stop-color="#0b1a14"/>
+  </linearGradient>
+  <linearGradient id="gold" x1="0%" y1="0%" x2="100%" y2="100%">
+    <stop offset="0%" stop-color="#fdf3d1"/>
+    <stop offset="50%" stop-color="#e8cd8a"/>
+    <stop offset="100%" stop-color="#c9a24d"/>
+  </linearGradient>
+  <linearGradient id="s" x1="0" x2="1">
+    <stop offset="0" stop-color="#000" stop-opacity=".45"/>
+    <stop offset="1" stop-color="#000" stop-opacity="0"/>
+  </linearGradient>
+  <radialGradient id="glow" cx="50%" cy="32%" r="45%">
+    <stop offset="0%" stop-color="#e8cd8a" stop-opacity=".15"/>
+    <stop offset="100%" stop-color="#000" stop-opacity="0"/>
+  </radialGradient>
+</defs>
+
+<!-- Cover Background -->
+<rect width="300" height="450" fill="url(#g)"/>
+<rect width="300" height="450" fill="url(#glow)"/>
+
+<!-- Geometric Frame -->
+<rect x="22" y="20" width="256" height="410" fill="none" stroke="#e8cd8a" stroke-opacity=".35" stroke-width="1.2"/>
+<rect x="26" y="24" width="248" height="402" fill="none" stroke="#e8cd8a" stroke-opacity=".2" stroke-width="0.8"/>
+<circle cx="22" cy="20" r="3" fill="#e8cd8a" opacity=".5"/>
+<circle cx="278" cy="20" r="3" fill="#e8cd8a" opacity=".5"/>
+<circle cx="22" cy="430" r="3" fill="#e8cd8a" opacity=".5"/>
+<circle cx="278" cy="430" r="3" fill="#e8cd8a" opacity=".5"/>
+
+<!-- Publisher & Best Seller Badge -->
+<text x="150" y="46" text-anchor="middle" font-family="'Plus Jakarta Sans',sans-serif" font-size="8.5" font-weight="700" letter-spacing="3.5" fill="#e8cd8a" opacity=".8">MENEMACA CLASSICS</text>
+<g transform="translate(150, 70)">
+  <rect x="-65" y="-10" width="130" height="20" rx="10" fill="#e8cd8a" fill-opacity=".15" stroke="#e8cd8a" stroke-width="1" stroke-opacity=".6"/>
+  <text x="0" y="4" text-anchor="middle" font-family="'Plus Jakarta Sans',sans-serif" font-size="8" font-weight="800" letter-spacing="2" fill="#fdf3d1">★ MEGA BEST SELLER ★</text>
+</g>
+
+<!-- Stoic Artwork Emblem (Greek Column & Philosopher Silhouette) -->
+<g transform="translate(150, 150)">
+  <!-- Outer Gold Laurel / Circle -->
+  <circle cx="0" cy="0" r="44" fill="none" stroke="#e8cd8a" stroke-width="1.5" stroke-opacity=".5" stroke-dasharray="4 2"/>
+  <circle cx="0" cy="0" r="38" fill="#142c23" stroke="#e8cd8a" stroke-width="1.8"/>
+  
+  <!-- Stylized Classical Greek Column & Flame of Wisdom -->
+  <path d="M-18 24 L18 24 M-14 20 L14 20 M-10 20 L-10 -12 M-3 20 L-3 -12 M4 20 L4 -12 M11 20 L11 -12 M-16 -12 L16 -12 M-18 -16 L18 -16" stroke="url(#gold)" stroke-width="2" stroke-linecap="round"/>
+  <!-- Wisdom Flame -->
+  <path d="M0 -22 C-6 -14 -4 -6 0 0 C4 -6 6 -14 0 -22 Z" fill="url(#gold)"/>
+  <circle cx="0" cy="-8" r="2.5" fill="#fdf3d1"/>
+</g>
+
+<!-- Title Section -->
+<text x="150" y="240" text-anchor="middle" font-family="'Playfair Display',Georgia,serif" font-weight="800" font-size="28" fill="#ffffff" letter-spacing="1">
+  FILOSOFI TERAS
+</text>
+<rect x="110" y="254" width="80" height="2" fill="url(#gold)"/>
+
+<!-- Subtitle -->
+<text x="150" y="278" text-anchor="middle" font-family="'Plus Jakarta Sans',sans-serif" font-weight="600" font-size="10" letter-spacing="1" fill="#e8cd8a">
+  PANDUAN STOIKISME PRAKTIS
+</text>
+<text x="150" y="294" text-anchor="middle" font-family="'Plus Jakarta Sans',sans-serif" font-weight="400" font-size="9" fill="#c4d1c9" opacity=".9">
+  Menghadapi Kecemasan &amp; Emosi Negatif
+</text>
+
+<!-- Bottom Divider & Quote -->
+<text x="150" y="340" text-anchor="middle" font-family="'Playfair Display',Georgia,serif" font-style="italic" font-size="11" fill="#e8cd8a" opacity=".8">
+  "Bukan hal di luar kita yang mengganggu,
+</text>
+<text x="150" y="356" text-anchor="middle" font-family="'Playfair Display',Georgia,serif" font-style="italic" font-size="11" fill="#e8cd8a" opacity=".8">
+  melainkan pikiran kita tentang hal itu."
+</text>
+
+<!-- Author -->
+<g transform="translate(150, 405)">
+  <line x1="-70" y1="0" x2="-25" y2="0" stroke="#e8cd8a" stroke-opacity=".4"/>
+  <text x="0" y="4" text-anchor="middle" font-family="'Plus Jakarta Sans',sans-serif" font-weight="800" font-size="11.5" letter-spacing="2" fill="#ffffff">
+    HENRY MANAMPIRING
+  </text>
+  <line x1="25" y1="0" x2="70" y2="0" stroke="#e8cd8a" stroke-opacity=".4"/>
+</g>
+
+<!-- Book Spine 3D Effect -->
+<rect width="14" height="450" fill="url(#s)"/>
+<rect x="14" width="1.5" height="450" fill="#fff" opacity=".18"/>
+</svg>
